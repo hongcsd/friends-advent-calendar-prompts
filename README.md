@@ -1,5 +1,7 @@
 # Friends Advent Calendar Prompts & 2026 Open Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24738384.svg)](https://doi.org/10.5281/zenodo.24738384)
+
 A clean, open-licensed dataset of **120 concise friends advent calendar note ideas** (all verified `<= 200` characters) across 6 real-world categories, paired with a **2026 online friends advent calendar comparison CSV** and a zero-dependency Node.js CLI to draw balanced 24-door sets.
 
 Maintained alongside [OurFriendsAdvent](https://ourfriendsadvent.com/) — a free, password-free online friends advent calendar where your friends secretly fill 24 doors for December 1–24. Browse the web edition of these prompts at [ourfriendsadvent.com/ideas](https://ourfriendsadvent.com/ideas).
