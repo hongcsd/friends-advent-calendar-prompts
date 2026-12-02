@@ -1,0 +1,121 @@
+id,category,tone,char_count,anonymous_friendly,prompt_text
+note-001,gratitude,warm,136,true,You are the first person I want to text when something tiny and ridiculous happens. Thank you for making ordinary Tuesdays feel lighter.
+note-002,gratitude,warm,109,true,Still grateful for the way you showed up this year without making it a big production. Quiet loyalty is rare.
+note-003,gratitude,warm,109,false,Thank you for never judging my half-baked 1 a.m. voice notes and always replying like they are breaking news.
+note-004,gratitude,warm,94,true,Your laugh immediately lowers the blood pressure of every room you walk into. Never change it.
+note-005,gratitude,warm,102,true,"You listen to understand, not just to wait for your turn to talk. That is my favorite thing about you."
+note-006,gratitude,warm,112,false,"If this year had an MVP award for keeping our group chat alive and sane, it would have your name engraved on it."
+note-007,gratitude,warm,118,true,"Thank you for remembering the small details—my coffee order, my big days, and when I actually just need a distraction."
+note-008,gratitude,warm,113,true,You make people feel welcome in under thirty seconds. Watching you do that all year has been a quiet masterclass.
+note-009,gratitude,warm,100,false,I owe you at least four coffees for all the times you talked me off a ledge with two calm sentences.
+note-010,gratitude,warm,103,true,Grateful we can sit in complete silence for twenty minutes and neither of us feels the need to fill it.
+note-011,gratitude,warm,114,true,You celebrate other people's wins like they are your own. That kind of generosity sticks with everyone around you.
+note-012,gratitude,warm,113,false,"Thank you for always giving me the honest answer instead of the easy one, even when I needed a minute to hear it."
+note-013,gratitude,warm,93,true,Every season of my life has been noticeably better since you joined the cast. Happy December.
+note-014,gratitude,warm,107,true,You somehow know the exact difference between when I want advice and when I just want you to agree with me.
+note-015,gratitude,warm,91,false,"Thank you for being my default plus-one for errands, bad movies, and last-minute food runs."
+note-016,gratitude,warm,97,true,I hope you know how many people feel calmer the second they see your name pop up on their screen.
+note-017,gratitude,warm,104,true,You worked harder this year than you give yourself credit for. Take today as proof that someone noticed.
+note-018,gratitude,warm,101,false,Thanks for never letting a busy month turn into a silent year. Your random check-ins mean everything.
+note-019,gratitude,warm,99,true,You turn boring afternoons into stories we still tell three winters later. Thank you for being you.
+note-020,gratitude,warm,93,true,Here is your official reminder that you are deeply appreciated by more people than you think.
+note-021,inside-jokes,funny,122,false,Reminder: I still have the receipt for that time you insisted we did not need directions. We walked 40 minutes in circles.
+note-022,inside-jokes,funny,99,true,I am legally obligated to mention your iconic snack hoarding habit at least once before New Year's.
+note-023,inside-jokes,funny,106,false,Friendly December check-in: have you finally finished that hobby you bought $120 of supplies for in March?
+note-024,inside-jokes,funny,117,true,"If we ever get stranded on a desert island, I am putting you in charge of playlists and banning you from map reading."
+note-025,inside-jokes,funny,102,false,Your ability to say 'I am five minutes away' while still wearing a towel deserves Olympic recognition.
+note-026,inside-jokes,funny,109,true,Still thinking about the time you tried to look chill after tripping over absolutely nothing. 10/10 recovery.
+note-027,inside-jokes,funny,99,false,"Every time I hear that one song in a grocery store, I immediately think of our worst karaoke night."
+note-028,inside-jokes,funny,96,true,This door contains one free pass to say 'I told you so' at any point next year. Spend it wisely.
+note-029,inside-jokes,funny,99,false,I admire your confidence when ordering the spiciest item on the menu and immediately regretting it.
+note-030,inside-jokes,funny,86,true,Just a Secret Friend checking if you have closed any of your 74 open browser tabs yet.
+note-031,inside-jokes,funny,108,false,"Next time you say 'quick coffee', I am blocking off three hours on my calendar like a seasoned professional."
+note-032,inside-jokes,funny,102,true,You are the only person I know who can turn a two-minute story into a gripping three-part documentary.
+note-033,inside-jokes,funny,93,false,My favorite genre of thriller is watching you try to keep a surprise for more than six hours.
+note-034,inside-jokes,funny,93,true,Official forecast for today: 90% chance you forget where you put your phone while holding it.
+note-035,inside-jokes,funny,104,false,We still need to apologize to the waiter who watched us debate dessert for twenty-five straight minutes.
+note-036,inside-jokes,funny,106,true,"If overthinking burned calories, you would be training for a marathon right now. Breathe and eat a cookie."
+note-037,inside-jokes,funny,84,false,This note is redeemable for one completely unhinged rant with zero pushback from me.
+note-038,inside-jokes,funny,106,true,Still impressed by how fast you can adopt a brand-new catchphrase and make the entire friend group say it.
+note-039,inside-jokes,funny,75,false,Remember when we swore we would go to bed early on that trip? Neither do I.
+note-040,inside-jokes,funny,104,true,"May your December coffee be hot, your Wi-Fi be fast, and your screenshots stay safely in the right chat."
+note-041,long-distance,warm,103,false,"Different zip codes, same exact wavelength. Counting down until we are sitting at the same table again."
+note-042,long-distance,warm,99,true,"Even from miles away, you still feel like my next-door neighbor. Raising a mug to you this morning."
+note-043,long-distance,warm,88,false,"Time zones are rude, but our 3 a.m. cross-country text threads are elite. Miss you tons."
+note-044,long-distance,warm,90,true,"Next time we are in the same city, first round of coffee and pastries is completely on me."
+note-045,long-distance,warm,105,false,I walked past a place today that looked 100% like your vibe and instantly wished you were here to see it.
+note-046,long-distance,warm,103,true,"Distance changed our frequency, never our closeness. Pick up right where we left off whenever you call."
+note-047,long-distance,warm,98,false,Putting it in writing behind this door: we are booking a real weekend catch-up before next summer.
+note-048,long-distance,warm,107,true,"Sending you a warm winter hug across the map. Open the window—if it's freezing, that's my weather arriving."
+note-049,long-distance,warm,93,false,I still save the best memes all week just so I can drop them in your inbox on Sunday morning.
+note-050,long-distance,warm,98,true,"No matter how many miles sit between us, you are still on my emergency contact list for good news."
+note-051,long-distance,warm,113,false,Missing our unplanned Friday dinners. Let's do a video call with takeout next week—my treat on picking the movie.
+note-052,long-distance,warm,101,true,Some friendships survive distance effortlessly because the foundation was built right. Ours is proof.
+note-053,long-distance,warm,106,false,"Whenever I land in your time zone, I expect the full local tour and at least one questionable bakery stop."
+note-054,long-distance,warm,72,true,Thinking of you from afar today. Hope your morning starts slow and warm.
+note-055,long-distance,warm,92,false,Even a five-minute voice note from you feels like hanging out on the couch for an afternoon.
+note-056,long-distance,warm,99,true,Miles apart does not mean out of mind. You are part of my favorite memories from every single year.
+note-057,long-distance,warm,87,false,I still recommend your favorite spots in my city like you live right around the corner.
+note-058,long-distance,warm,81,true,Here is to fewer airport goodbyes and more overlapping calendars in the new year.
+note-059,long-distance,warm,106,false,Text me a photo of whatever mug you are drinking out of today—pretending we are having breakfast together.
+note-060,long-distance,warm,74,true,Geography really tried to slow this friendship down and failed completely.
+note-061,mini-challenges,playful,103,true,Today's tiny mission: buy yourself the slightly nicer coffee or treat without checking the price twice.
+note-062,mini-challenges,playful,95,true,"December dare: step outside for 10 minutes with zero podcasts, zero scrolling, just winter air."
+note-063,mini-challenges,playful,95,false,Send the group chat the very last photo in your camera roll with zero context. Rules are rules.
+note-064,mini-challenges,playful,102,true,Put on the song you were most obsessed with in 2018 and play it at full volume while making breakfast.
+note-065,mini-challenges,playful,98,true,Drink a full glass of water right now and drop your shoulders away from your ears. You're welcome.
+note-066,mini-challenges,playful,91,false,"Text me one tiny thing you are weirdly proud of from this year—no humblebrags, full credit."
+note-067,mini-challenges,playful,103,true,Tonight's assignment: go to bed 30 minutes earlier than usual with your phone charging across the room.
+note-068,mini-challenges,playful,112,true,"Take a photo of the coziest light you see today—a lamp, sunset, or street glow—and save it in a December folder."
+note-069,mini-challenges,playful,102,false,Pick one restaurant we have never tried and drop the name in chat. Next hangout is officially decided.
+note-070,mini-challenges,playful,104,true,"Write down three things from this year you do NOT want to carry into January, then throw the paper away."
+note-071,mini-challenges,playful,102,true,"Compliment a stranger today—jacket, dog, haircut, anything. Watch how fast their whole face lights up."
+note-072,mini-challenges,playful,95,false,Reply to whoever you think wrote this door with your honest guess. Winner gets bragging rights.
+note-073,mini-challenges,playful,83,true,Make yourself a warm drink and read ten pages of anything that is not a work email.
+note-074,mini-challenges,playful,88,true,Delete 15 blurry screenshots from your phone right now. Tiny digital reset for December.
+note-075,mini-challenges,playful,101,false,Send a 10-second voice note rating your week so far on a scale of 'burnt toast' to 'fresh croissant'.
+note-076,mini-challenges,playful,96,true,Do one small task you have been putting off for three weeks. It takes four minutes; go crush it.
+note-077,mini-challenges,playful,78,true,"Cook or order your ultimate comfort meal tonight—zero guilt, maximum coziness."
+note-078,mini-challenges,playful,80,false,Drop your top 3 songs of the year in our chat today so I can steal at least one.
+note-079,mini-challenges,playful,89,true,Look back at photos from January and notice how much you survived and outgrew since then.
+note-080,mini-challenges,playful,92,true,Take five slow breaths before opening your first work app today. Calendar owner's privilege.
+note-081,nostalgia,reflective,97,false,Remember our very first hangout? I had no idea we would still be laughing about life years later.
+note-082,nostalgia,reflective,97,true,One of my favorite memories of this year was just walking and talking with you until it got dark.
+note-083,nostalgia,reflective,107,false,Still cannot believe how chaotic that weekend trip was—and I would book the exact same mess all over again.
+note-084,nostalgia,reflective,107,true,Every winter reminds me of the quiet conversations we had when things felt uncertain. Look how far we came.
+note-085,nostalgia,reflective,104,false,I found an old photo of us from three years ago and immediately smiled. We looked so clueless and happy.
+note-086,nostalgia,reflective,114,true,Funny how the best nights are never the expensive planned ones—they're always the kitchen-floor talks at midnight.
+note-087,nostalgia,reflective,95,false,Still grateful for the day our paths randomly crossed. Best plot twist in my personal timeline.
+note-088,nostalgia,reflective,100,true,I hope twenty years from now we are still retelling the same five stories and laughing just as hard.
+note-089,nostalgia,reflective,87,false,Remember when we thought our biggest problem was figuring out where to eat? Good times.
+note-090,nostalgia,reflective,107,true,You have seen me through at least three different haircuts and two career pivots. True hall-of-fame friend.
+note-091,nostalgia,reflective,108,false,That late-night drive with the windows cracked and the playlist on shuffle still lives rent-free in my head.
+note-092,nostalgia,reflective,98,true,"Looking back on this year, every highlight reel moment had your voice somewhere in the background."
+note-093,nostalgia,reflective,108,false,We have collected enough ridiculous memories to write a sitcom nobody would believe is based on real events.
+note-094,nostalgia,reflective,96,true,Thank you for keeping our old traditions alive even when everyone's schedules got twice as busy.
+note-095,nostalgia,reflective,104,false,Still remember how hard we laughed when everything went wrong on that outing and we just rolled with it.
+note-096,nostalgia,reflective,82,true,Some friendships fade when a chapter ends; ours just keeps getting better sequels.
+note-097,nostalgia,reflective,99,false,I still remember the exact pep talk you gave me when I almost chickened out. Changed my whole year.
+note-098,nostalgia,reflective,88,true,May next year bring us just as many unscheduled afternoons that turn into core memories.
+note-099,nostalgia,reflective,96,false,"From our earliest coffee chats to right now, you have stayed 100% genuine the whole way through."
+note-100,nostalgia,reflective,101,true,Here is a toast to the version of us from five years ago—they would be so proud of who you are today.
+note-101,anonymous-compliments,secret,101,true,"Secret Friend note: you have the best taste in music, clothes, and small details in the entire group."
+note-102,anonymous-compliments,secret,92,true,You probably do not realize how often people quote your advice when you are not in the room.
+note-103,anonymous-compliments,secret,101,true,From an anonymous admirer in your circle: your quiet kindness is the glue that holds people together.
+note-104,anonymous-compliments,secret,100,true,Guess who? Just someone who thinks you are way braver and smarter than you give yourself credit for.
+note-105,anonymous-compliments,secret,105,true,"Secret truth: whenever I see you are invited to a gathering, my RSVP immediately flips from maybe to yes."
+note-106,anonymous-compliments,secret,92,true,You have a rare gift for making awkward newcomers feel like old friends within five minutes.
+note-107,anonymous-compliments,secret,93,true,"Anonymous reminder: your energy is genuinely contagious—in the calm, warm, best possible way."
+note-108,anonymous-compliments,secret,96,true,Someone in your friend group secretly looks up to how steady you stay when things get stressful.
+note-109,anonymous-compliments,secret,86,true,"No name attached, just pure truth: you are effortlessly funny without ever being mean."
+note-110,anonymous-compliments,secret,98,true,Secret note: the way you remember small things people mention once makes everyone feel truly seen.
+note-111,anonymous-compliments,secret,108,true,"You bring out the most honest, relaxed version of everyone around you. Do not underestimate that superpower."
+note-112,anonymous-compliments,secret,82,true,Anonymous compliment: your creative instincts are sharp—trust them more next year.
+note-113,anonymous-compliments,secret,100,true,"Signed Secret Friend: if there were a prize for most reliable human in December, you would sweep it."
+note-114,anonymous-compliments,secret,83,true,You have a way of lighting up a room without trying to be the loudest person in it.
+note-115,anonymous-compliments,secret,101,true,Just a secret door to say: watching you grow this year has quietly inspired more of us than you know.
+note-116,anonymous-compliments,secret,106,true,Mystery friend check-in: you deserve the same patience and warmth you hand out so freely to everyone else.
+note-117,anonymous-compliments,secret,103,true,"Secret fan club update: membership is thriving, and we are all rooting for your biggest goal next year."
+note-118,anonymous-compliments,secret,82,true,You make hard conversations feel safe and ordinary days feel worth showing up for.
+note-119,anonymous-compliments,secret,96,true,No clue who wrote this? Good. Just accept the compliment: you are one of the best people I know.
+note-120,anonymous-compliments,secret,97,true,"Final secret message: whatever you are doubting right now, you are way more ready than you think."

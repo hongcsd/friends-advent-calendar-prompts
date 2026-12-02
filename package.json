@@ -1,0 +1,23 @@
+{
+  "name": "friends-advent-calendar-prompts",
+  "version": "1.0.0",
+  "description": "Open CC BY 4.0 dataset of 120 concise (<=200 char) friends advent calendar note prompts + 2026 online advent calendar tools comparison and zero-dependency 24-door selector CLI.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "advent-prompts": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "advent-calendar",
+    "friends-advent-calendar",
+    "christmas",
+    "open-data",
+    "prompts",
+    "dataset"
+  ],
+  "homepage": "https://ourfriendsadvent.com/",
+  "license": "MIT"
+}

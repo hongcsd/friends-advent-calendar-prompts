@@ -1,0 +1,970 @@
+{
+  "dataset": "friends-advent-calendar-notes-2026",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-02",
+  "max_char_limit": 200,
+  "source_url": "https://ourfriendsadvent.com/ideas",
+  "count": 120,
+  "items": [
+    {
+      "id": "note-001",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 136,
+      "anonymous_friendly": "true",
+      "prompt_text": "You are the first person I want to text when something tiny and ridiculous happens. Thank you for making ordinary Tuesdays feel lighter."
+    },
+    {
+      "id": "note-002",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 109,
+      "anonymous_friendly": "true",
+      "prompt_text": "Still grateful for the way you showed up this year without making it a big production. Quiet loyalty is rare."
+    },
+    {
+      "id": "note-003",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 109,
+      "anonymous_friendly": "false",
+      "prompt_text": "Thank you for never judging my half-baked 1 a.m. voice notes and always replying like they are breaking news."
+    },
+    {
+      "id": "note-004",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 94,
+      "anonymous_friendly": "true",
+      "prompt_text": "Your laugh immediately lowers the blood pressure of every room you walk into. Never change it."
+    },
+    {
+      "id": "note-005",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 102,
+      "anonymous_friendly": "true",
+      "prompt_text": "You listen to understand, not just to wait for your turn to talk. That is my favorite thing about you."
+    },
+    {
+      "id": "note-006",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 112,
+      "anonymous_friendly": "false",
+      "prompt_text": "If this year had an MVP award for keeping our group chat alive and sane, it would have your name engraved on it."
+    },
+    {
+      "id": "note-007",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 118,
+      "anonymous_friendly": "true",
+      "prompt_text": "Thank you for remembering the small details—my coffee order, my big days, and when I actually just need a distraction."
+    },
+    {
+      "id": "note-008",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 113,
+      "anonymous_friendly": "true",
+      "prompt_text": "You make people feel welcome in under thirty seconds. Watching you do that all year has been a quiet masterclass."
+    },
+    {
+      "id": "note-009",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 100,
+      "anonymous_friendly": "false",
+      "prompt_text": "I owe you at least four coffees for all the times you talked me off a ledge with two calm sentences."
+    },
+    {
+      "id": "note-010",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 103,
+      "anonymous_friendly": "true",
+      "prompt_text": "Grateful we can sit in complete silence for twenty minutes and neither of us feels the need to fill it."
+    },
+    {
+      "id": "note-011",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 114,
+      "anonymous_friendly": "true",
+      "prompt_text": "You celebrate other people's wins like they are your own. That kind of generosity sticks with everyone around you."
+    },
+    {
+      "id": "note-012",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 113,
+      "anonymous_friendly": "false",
+      "prompt_text": "Thank you for always giving me the honest answer instead of the easy one, even when I needed a minute to hear it."
+    },
+    {
+      "id": "note-013",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 93,
+      "anonymous_friendly": "true",
+      "prompt_text": "Every season of my life has been noticeably better since you joined the cast. Happy December."
+    },
+    {
+      "id": "note-014",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 107,
+      "anonymous_friendly": "true",
+      "prompt_text": "You somehow know the exact difference between when I want advice and when I just want you to agree with me."
+    },
+    {
+      "id": "note-015",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 91,
+      "anonymous_friendly": "false",
+      "prompt_text": "Thank you for being my default plus-one for errands, bad movies, and last-minute food runs."
+    },
+    {
+      "id": "note-016",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 97,
+      "anonymous_friendly": "true",
+      "prompt_text": "I hope you know how many people feel calmer the second they see your name pop up on their screen."
+    },
+    {
+      "id": "note-017",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 104,
+      "anonymous_friendly": "true",
+      "prompt_text": "You worked harder this year than you give yourself credit for. Take today as proof that someone noticed."
+    },
+    {
+      "id": "note-018",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 101,
+      "anonymous_friendly": "false",
+      "prompt_text": "Thanks for never letting a busy month turn into a silent year. Your random check-ins mean everything."
+    },
+    {
+      "id": "note-019",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 99,
+      "anonymous_friendly": "true",
+      "prompt_text": "You turn boring afternoons into stories we still tell three winters later. Thank you for being you."
+    },
+    {
+      "id": "note-020",
+      "category": "gratitude",
+      "tone": "warm",
+      "char_count": 93,
+      "anonymous_friendly": "true",
+      "prompt_text": "Here is your official reminder that you are deeply appreciated by more people than you think."
+    },
+    {
+      "id": "note-021",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 122,
+      "anonymous_friendly": "false",
+      "prompt_text": "Reminder: I still have the receipt for that time you insisted we did not need directions. We walked 40 minutes in circles."
+    },
+    {
+      "id": "note-022",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 99,
+      "anonymous_friendly": "true",
+      "prompt_text": "I am legally obligated to mention your iconic snack hoarding habit at least once before New Year's."
+    },
+    {
+      "id": "note-023",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 106,
+      "anonymous_friendly": "false",
+      "prompt_text": "Friendly December check-in: have you finally finished that hobby you bought $120 of supplies for in March?"
+    },
+    {
+      "id": "note-024",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 117,
+      "anonymous_friendly": "true",
+      "prompt_text": "If we ever get stranded on a desert island, I am putting you in charge of playlists and banning you from map reading."
+    },
+    {
+      "id": "note-025",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 102,
+      "anonymous_friendly": "false",
+      "prompt_text": "Your ability to say 'I am five minutes away' while still wearing a towel deserves Olympic recognition."
+    },
+    {
+      "id": "note-026",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 109,
+      "anonymous_friendly": "true",
+      "prompt_text": "Still thinking about the time you tried to look chill after tripping over absolutely nothing. 10/10 recovery."
+    },
+    {
+      "id": "note-027",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 99,
+      "anonymous_friendly": "false",
+      "prompt_text": "Every time I hear that one song in a grocery store, I immediately think of our worst karaoke night."
+    },
+    {
+      "id": "note-028",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 96,
+      "anonymous_friendly": "true",
+      "prompt_text": "This door contains one free pass to say 'I told you so' at any point next year. Spend it wisely."
+    },
+    {
+      "id": "note-029",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 99,
+      "anonymous_friendly": "false",
+      "prompt_text": "I admire your confidence when ordering the spiciest item on the menu and immediately regretting it."
+    },
+    {
+      "id": "note-030",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 86,
+      "anonymous_friendly": "true",
+      "prompt_text": "Just a Secret Friend checking if you have closed any of your 74 open browser tabs yet."
+    },
+    {
+      "id": "note-031",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 108,
+      "anonymous_friendly": "false",
+      "prompt_text": "Next time you say 'quick coffee', I am blocking off three hours on my calendar like a seasoned professional."
+    },
+    {
+      "id": "note-032",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 102,
+      "anonymous_friendly": "true",
+      "prompt_text": "You are the only person I know who can turn a two-minute story into a gripping three-part documentary."
+    },
+    {
+      "id": "note-033",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 93,
+      "anonymous_friendly": "false",
+      "prompt_text": "My favorite genre of thriller is watching you try to keep a surprise for more than six hours."
+    },
+    {
+      "id": "note-034",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 93,
+      "anonymous_friendly": "true",
+      "prompt_text": "Official forecast for today: 90% chance you forget where you put your phone while holding it."
+    },
+    {
+      "id": "note-035",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 104,
+      "anonymous_friendly": "false",
+      "prompt_text": "We still need to apologize to the waiter who watched us debate dessert for twenty-five straight minutes."
+    },
+    {
+      "id": "note-036",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 106,
+      "anonymous_friendly": "true",
+      "prompt_text": "If overthinking burned calories, you would be training for a marathon right now. Breathe and eat a cookie."
+    },
+    {
+      "id": "note-037",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 84,
+      "anonymous_friendly": "false",
+      "prompt_text": "This note is redeemable for one completely unhinged rant with zero pushback from me."
+    },
+    {
+      "id": "note-038",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 106,
+      "anonymous_friendly": "true",
+      "prompt_text": "Still impressed by how fast you can adopt a brand-new catchphrase and make the entire friend group say it."
+    },
+    {
+      "id": "note-039",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 75,
+      "anonymous_friendly": "false",
+      "prompt_text": "Remember when we swore we would go to bed early on that trip? Neither do I."
+    },
+    {
+      "id": "note-040",
+      "category": "inside-jokes",
+      "tone": "funny",
+      "char_count": 104,
+      "anonymous_friendly": "true",
+      "prompt_text": "May your December coffee be hot, your Wi-Fi be fast, and your screenshots stay safely in the right chat."
+    },
+    {
+      "id": "note-041",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 103,
+      "anonymous_friendly": "false",
+      "prompt_text": "Different zip codes, same exact wavelength. Counting down until we are sitting at the same table again."
+    },
+    {
+      "id": "note-042",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 99,
+      "anonymous_friendly": "true",
+      "prompt_text": "Even from miles away, you still feel like my next-door neighbor. Raising a mug to you this morning."
+    },
+    {
+      "id": "note-043",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 88,
+      "anonymous_friendly": "false",
+      "prompt_text": "Time zones are rude, but our 3 a.m. cross-country text threads are elite. Miss you tons."
+    },
+    {
+      "id": "note-044",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 90,
+      "anonymous_friendly": "true",
+      "prompt_text": "Next time we are in the same city, first round of coffee and pastries is completely on me."
+    },
+    {
+      "id": "note-045",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 105,
+      "anonymous_friendly": "false",
+      "prompt_text": "I walked past a place today that looked 100% like your vibe and instantly wished you were here to see it."
+    },
+    {
+      "id": "note-046",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 103,
+      "anonymous_friendly": "true",
+      "prompt_text": "Distance changed our frequency, never our closeness. Pick up right where we left off whenever you call."
+    },
+    {
+      "id": "note-047",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 98,
+      "anonymous_friendly": "false",
+      "prompt_text": "Putting it in writing behind this door: we are booking a real weekend catch-up before next summer."
+    },
+    {
+      "id": "note-048",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 107,
+      "anonymous_friendly": "true",
+      "prompt_text": "Sending you a warm winter hug across the map. Open the window—if it's freezing, that's my weather arriving."
+    },
+    {
+      "id": "note-049",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 93,
+      "anonymous_friendly": "false",
+      "prompt_text": "I still save the best memes all week just so I can drop them in your inbox on Sunday morning."
+    },
+    {
+      "id": "note-050",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 98,
+      "anonymous_friendly": "true",
+      "prompt_text": "No matter how many miles sit between us, you are still on my emergency contact list for good news."
+    },
+    {
+      "id": "note-051",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 113,
+      "anonymous_friendly": "false",
+      "prompt_text": "Missing our unplanned Friday dinners. Let's do a video call with takeout next week—my treat on picking the movie."
+    },
+    {
+      "id": "note-052",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 101,
+      "anonymous_friendly": "true",
+      "prompt_text": "Some friendships survive distance effortlessly because the foundation was built right. Ours is proof."
+    },
+    {
+      "id": "note-053",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 106,
+      "anonymous_friendly": "false",
+      "prompt_text": "Whenever I land in your time zone, I expect the full local tour and at least one questionable bakery stop."
+    },
+    {
+      "id": "note-054",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 72,
+      "anonymous_friendly": "true",
+      "prompt_text": "Thinking of you from afar today. Hope your morning starts slow and warm."
+    },
+    {
+      "id": "note-055",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 92,
+      "anonymous_friendly": "false",
+      "prompt_text": "Even a five-minute voice note from you feels like hanging out on the couch for an afternoon."
+    },
+    {
+      "id": "note-056",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 99,
+      "anonymous_friendly": "true",
+      "prompt_text": "Miles apart does not mean out of mind. You are part of my favorite memories from every single year."
+    },
+    {
+      "id": "note-057",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 87,
+      "anonymous_friendly": "false",
+      "prompt_text": "I still recommend your favorite spots in my city like you live right around the corner."
+    },
+    {
+      "id": "note-058",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 81,
+      "anonymous_friendly": "true",
+      "prompt_text": "Here is to fewer airport goodbyes and more overlapping calendars in the new year."
+    },
+    {
+      "id": "note-059",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 106,
+      "anonymous_friendly": "false",
+      "prompt_text": "Text me a photo of whatever mug you are drinking out of today—pretending we are having breakfast together."
+    },
+    {
+      "id": "note-060",
+      "category": "long-distance",
+      "tone": "warm",
+      "char_count": 74,
+      "anonymous_friendly": "true",
+      "prompt_text": "Geography really tried to slow this friendship down and failed completely."
+    },
+    {
+      "id": "note-061",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 103,
+      "anonymous_friendly": "true",
+      "prompt_text": "Today's tiny mission: buy yourself the slightly nicer coffee or treat without checking the price twice."
+    },
+    {
+      "id": "note-062",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 95,
+      "anonymous_friendly": "true",
+      "prompt_text": "December dare: step outside for 10 minutes with zero podcasts, zero scrolling, just winter air."
+    },
+    {
+      "id": "note-063",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 95,
+      "anonymous_friendly": "false",
+      "prompt_text": "Send the group chat the very last photo in your camera roll with zero context. Rules are rules."
+    },
+    {
+      "id": "note-064",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 102,
+      "anonymous_friendly": "true",
+      "prompt_text": "Put on the song you were most obsessed with in 2018 and play it at full volume while making breakfast."
+    },
+    {
+      "id": "note-065",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 98,
+      "anonymous_friendly": "true",
+      "prompt_text": "Drink a full glass of water right now and drop your shoulders away from your ears. You're welcome."
+    },
+    {
+      "id": "note-066",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 91,
+      "anonymous_friendly": "false",
+      "prompt_text": "Text me one tiny thing you are weirdly proud of from this year—no humblebrags, full credit."
+    },
+    {
+      "id": "note-067",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 103,
+      "anonymous_friendly": "true",
+      "prompt_text": "Tonight's assignment: go to bed 30 minutes earlier than usual with your phone charging across the room."
+    },
+    {
+      "id": "note-068",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 112,
+      "anonymous_friendly": "true",
+      "prompt_text": "Take a photo of the coziest light you see today—a lamp, sunset, or street glow—and save it in a December folder."
+    },
+    {
+      "id": "note-069",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 102,
+      "anonymous_friendly": "false",
+      "prompt_text": "Pick one restaurant we have never tried and drop the name in chat. Next hangout is officially decided."
+    },
+    {
+      "id": "note-070",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 104,
+      "anonymous_friendly": "true",
+      "prompt_text": "Write down three things from this year you do NOT want to carry into January, then throw the paper away."
+    },
+    {
+      "id": "note-071",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 102,
+      "anonymous_friendly": "true",
+      "prompt_text": "Compliment a stranger today—jacket, dog, haircut, anything. Watch how fast their whole face lights up."
+    },
+    {
+      "id": "note-072",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 95,
+      "anonymous_friendly": "false",
+      "prompt_text": "Reply to whoever you think wrote this door with your honest guess. Winner gets bragging rights."
+    },
+    {
+      "id": "note-073",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 83,
+      "anonymous_friendly": "true",
+      "prompt_text": "Make yourself a warm drink and read ten pages of anything that is not a work email."
+    },
+    {
+      "id": "note-074",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 88,
+      "anonymous_friendly": "true",
+      "prompt_text": "Delete 15 blurry screenshots from your phone right now. Tiny digital reset for December."
+    },
+    {
+      "id": "note-075",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 101,
+      "anonymous_friendly": "false",
+      "prompt_text": "Send a 10-second voice note rating your week so far on a scale of 'burnt toast' to 'fresh croissant'."
+    },
+    {
+      "id": "note-076",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 96,
+      "anonymous_friendly": "true",
+      "prompt_text": "Do one small task you have been putting off for three weeks. It takes four minutes; go crush it."
+    },
+    {
+      "id": "note-077",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 78,
+      "anonymous_friendly": "true",
+      "prompt_text": "Cook or order your ultimate comfort meal tonight—zero guilt, maximum coziness."
+    },
+    {
+      "id": "note-078",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 80,
+      "anonymous_friendly": "false",
+      "prompt_text": "Drop your top 3 songs of the year in our chat today so I can steal at least one."
+    },
+    {
+      "id": "note-079",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 89,
+      "anonymous_friendly": "true",
+      "prompt_text": "Look back at photos from January and notice how much you survived and outgrew since then."
+    },
+    {
+      "id": "note-080",
+      "category": "mini-challenges",
+      "tone": "playful",
+      "char_count": 92,
+      "anonymous_friendly": "true",
+      "prompt_text": "Take five slow breaths before opening your first work app today. Calendar owner's privilege."
+    },
+    {
+      "id": "note-081",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 97,
+      "anonymous_friendly": "false",
+      "prompt_text": "Remember our very first hangout? I had no idea we would still be laughing about life years later."
+    },
+    {
+      "id": "note-082",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 97,
+      "anonymous_friendly": "true",
+      "prompt_text": "One of my favorite memories of this year was just walking and talking with you until it got dark."
+    },
+    {
+      "id": "note-083",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 107,
+      "anonymous_friendly": "false",
+      "prompt_text": "Still cannot believe how chaotic that weekend trip was—and I would book the exact same mess all over again."
+    },
+    {
+      "id": "note-084",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 107,
+      "anonymous_friendly": "true",
+      "prompt_text": "Every winter reminds me of the quiet conversations we had when things felt uncertain. Look how far we came."
+    },
+    {
+      "id": "note-085",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 104,
+      "anonymous_friendly": "false",
+      "prompt_text": "I found an old photo of us from three years ago and immediately smiled. We looked so clueless and happy."
+    },
+    {
+      "id": "note-086",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 114,
+      "anonymous_friendly": "true",
+      "prompt_text": "Funny how the best nights are never the expensive planned ones—they're always the kitchen-floor talks at midnight."
+    },
+    {
+      "id": "note-087",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 95,
+      "anonymous_friendly": "false",
+      "prompt_text": "Still grateful for the day our paths randomly crossed. Best plot twist in my personal timeline."
+    },
+    {
+      "id": "note-088",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 100,
+      "anonymous_friendly": "true",
+      "prompt_text": "I hope twenty years from now we are still retelling the same five stories and laughing just as hard."
+    },
+    {
+      "id": "note-089",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 87,
+      "anonymous_friendly": "false",
+      "prompt_text": "Remember when we thought our biggest problem was figuring out where to eat? Good times."
+    },
+    {
+      "id": "note-090",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 107,
+      "anonymous_friendly": "true",
+      "prompt_text": "You have seen me through at least three different haircuts and two career pivots. True hall-of-fame friend."
+    },
+    {
+      "id": "note-091",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 108,
+      "anonymous_friendly": "false",
+      "prompt_text": "That late-night drive with the windows cracked and the playlist on shuffle still lives rent-free in my head."
+    },
+    {
+      "id": "note-092",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 98,
+      "anonymous_friendly": "true",
+      "prompt_text": "Looking back on this year, every highlight reel moment had your voice somewhere in the background."
+    },
+    {
+      "id": "note-093",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 108,
+      "anonymous_friendly": "false",
+      "prompt_text": "We have collected enough ridiculous memories to write a sitcom nobody would believe is based on real events."
+    },
+    {
+      "id": "note-094",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 96,
+      "anonymous_friendly": "true",
+      "prompt_text": "Thank you for keeping our old traditions alive even when everyone's schedules got twice as busy."
+    },
+    {
+      "id": "note-095",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 104,
+      "anonymous_friendly": "false",
+      "prompt_text": "Still remember how hard we laughed when everything went wrong on that outing and we just rolled with it."
+    },
+    {
+      "id": "note-096",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 82,
+      "anonymous_friendly": "true",
+      "prompt_text": "Some friendships fade when a chapter ends; ours just keeps getting better sequels."
+    },
+    {
+      "id": "note-097",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 99,
+      "anonymous_friendly": "false",
+      "prompt_text": "I still remember the exact pep talk you gave me when I almost chickened out. Changed my whole year."
+    },
+    {
+      "id": "note-098",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 88,
+      "anonymous_friendly": "true",
+      "prompt_text": "May next year bring us just as many unscheduled afternoons that turn into core memories."
+    },
+    {
+      "id": "note-099",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 96,
+      "anonymous_friendly": "false",
+      "prompt_text": "From our earliest coffee chats to right now, you have stayed 100% genuine the whole way through."
+    },
+    {
+      "id": "note-100",
+      "category": "nostalgia",
+      "tone": "reflective",
+      "char_count": 101,
+      "anonymous_friendly": "true",
+      "prompt_text": "Here is a toast to the version of us from five years ago—they would be so proud of who you are today."
+    },
+    {
+      "id": "note-101",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 101,
+      "anonymous_friendly": "true",
+      "prompt_text": "Secret Friend note: you have the best taste in music, clothes, and small details in the entire group."
+    },
+    {
+      "id": "note-102",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 92,
+      "anonymous_friendly": "true",
+      "prompt_text": "You probably do not realize how often people quote your advice when you are not in the room."
+    },
+    {
+      "id": "note-103",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 101,
+      "anonymous_friendly": "true",
+      "prompt_text": "From an anonymous admirer in your circle: your quiet kindness is the glue that holds people together."
+    },
+    {
+      "id": "note-104",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 100,
+      "anonymous_friendly": "true",
+      "prompt_text": "Guess who? Just someone who thinks you are way braver and smarter than you give yourself credit for."
+    },
+    {
+      "id": "note-105",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 105,
+      "anonymous_friendly": "true",
+      "prompt_text": "Secret truth: whenever I see you are invited to a gathering, my RSVP immediately flips from maybe to yes."
+    },
+    {
+      "id": "note-106",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 92,
+      "anonymous_friendly": "true",
+      "prompt_text": "You have a rare gift for making awkward newcomers feel like old friends within five minutes."
+    },
+    {
+      "id": "note-107",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 93,
+      "anonymous_friendly": "true",
+      "prompt_text": "Anonymous reminder: your energy is genuinely contagious—in the calm, warm, best possible way."
+    },
+    {
+      "id": "note-108",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 96,
+      "anonymous_friendly": "true",
+      "prompt_text": "Someone in your friend group secretly looks up to how steady you stay when things get stressful."
+    },
+    {
+      "id": "note-109",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 86,
+      "anonymous_friendly": "true",
+      "prompt_text": "No name attached, just pure truth: you are effortlessly funny without ever being mean."
+    },
+    {
+      "id": "note-110",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 98,
+      "anonymous_friendly": "true",
+      "prompt_text": "Secret note: the way you remember small things people mention once makes everyone feel truly seen."
+    },
+    {
+      "id": "note-111",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 108,
+      "anonymous_friendly": "true",
+      "prompt_text": "You bring out the most honest, relaxed version of everyone around you. Do not underestimate that superpower."
+    },
+    {
+      "id": "note-112",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 82,
+      "anonymous_friendly": "true",
+      "prompt_text": "Anonymous compliment: your creative instincts are sharp—trust them more next year."
+    },
+    {
+      "id": "note-113",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 100,
+      "anonymous_friendly": "true",
+      "prompt_text": "Signed Secret Friend: if there were a prize for most reliable human in December, you would sweep it."
+    },
+    {
+      "id": "note-114",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 83,
+      "anonymous_friendly": "true",
+      "prompt_text": "You have a way of lighting up a room without trying to be the loudest person in it."
+    },
+    {
+      "id": "note-115",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 101,
+      "anonymous_friendly": "true",
+      "prompt_text": "Just a secret door to say: watching you grow this year has quietly inspired more of us than you know."
+    },
+    {
+      "id": "note-116",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 106,
+      "anonymous_friendly": "true",
+      "prompt_text": "Mystery friend check-in: you deserve the same patience and warmth you hand out so freely to everyone else."
+    },
+    {
+      "id": "note-117",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 103,
+      "anonymous_friendly": "true",
+      "prompt_text": "Secret fan club update: membership is thriving, and we are all rooting for your biggest goal next year."
+    },
+    {
+      "id": "note-118",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 82,
+      "anonymous_friendly": "true",
+      "prompt_text": "You make hard conversations feel safe and ordinary days feel worth showing up for."
+    },
+    {
+      "id": "note-119",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 96,
+      "anonymous_friendly": "true",
+      "prompt_text": "No clue who wrote this? Good. Just accept the compliment: you are one of the best people I know."
+    },
+    {
+      "id": "note-120",
+      "category": "anonymous-compliments",
+      "tone": "secret",
+      "char_count": 97,
+      "anonymous_friendly": "true",
+      "prompt_text": "Final secret message: whatever you are doubting right now, you are way more ready than you think."
+    }
+  ]
+}
